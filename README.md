@@ -1,6 +1,6 @@
 # PORTFOLIO - iphone 15 pro
 iphone 15 pro 포트폴리오 웹사이트입니다. <br />
-URL : https://ezin-apple.netlify.app/
+URL : [https://ezin-apple.netlify.app/](https://peaceful-taffy-34bba3.netlify.app/)
 
 <br />
 
