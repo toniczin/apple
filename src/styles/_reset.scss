@@ -1,7 +1,8 @@
+@use "variables" as *;
 
-@use 'variables' as *;
-
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   border: 0;
@@ -21,7 +22,8 @@ body {
   background-color: var(--section-bg-color-dark);
 }
 
-ul, ol {
+ul,
+ol {
   list-style: none;
 }
 
@@ -67,5 +69,5 @@ strong {
   height: 1px;
   font-size: 1px;
   line-height: 1px;
-  clip: rect(1px,1px,1px,1px);
+  clip: rect(1px, 1px, 1px, 1px);
 }
