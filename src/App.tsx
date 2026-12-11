@@ -2,6 +2,7 @@ import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/sections/Hero/Hero";
 import { Design } from "@/sections/Design/Design";
+import { Ecosystem } from "@/sections/Ecosystem/Ecosystem";
 
 export default function App() {
   return (
@@ -14,6 +15,8 @@ export default function App() {
         <Hero />
 
         <Design />
+
+        <Ecosystem />
       </main>
 
       <Footer />
