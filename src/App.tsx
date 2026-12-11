@@ -1,5 +1,6 @@
 import { Nav } from "@/components/layout/Nav";
 import { Footer } from "@/components/layout/Footer";
+import { Hero } from "@/sections/Hero/Hero";
 
 export default function App() {
   return (
@@ -8,6 +9,8 @@ export default function App() {
 
       <main>
         <h1 className="hidden">iPhone 15 Pro and iPhone 15 Pro Max</h1>
+
+        <Hero />
       </main>
 
       <Footer />
