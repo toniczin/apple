@@ -1,4 +1,18 @@
 import "./Design.scss";
+import type { ResponsiveSrc } from "@/types/media";
+import { ResponsivePicture } from "@/components/common/ResponsivePicture";
+
+const DESIGN_LIGHTEST_SRC: ResponsiveSrc = {
+  mo: "/assets/imgs/design/design_lightest_small.jpg",
+  tb: "/assets/imgs/design/design_lightest_medium.jpg",
+  pc: "/assets/imgs/design/design_lightest_large.jpg",
+};
+
+const DESIGN_DURABLE_SRC: ResponsiveSrc = {
+  mo: "/assets/imgs/design/design_durable_small.jpg",
+  tb: "/assets/imgs/design/design_durable_medium.jpg",
+  pc: "/assets/imgs/design/design_durable_large.jpg",
+};
 
 export function Design() {
   return (
@@ -30,47 +44,19 @@ export function Design() {
             </div>
 
             <div className="design-grid__item lightest" data-jsaction="zoom-in-out">
-              <picture className="design-grid__picture">
-                <source
-                  srcSet="/assets/imgs/design/design_lightest_small.jpg"
-                  media="(max-width:734px)"
-                />
-                <source
-                  srcSet="/assets/imgs/design/design_lightest_medium.jpg"
-                  media="(max-width:1068px)"
-                />
-                <source
-                  srcSet="/assets/imgs/design/design_lightest_large.jpg"
-                  media="(max-width:1440px)"
-                />
-                <img
-                  src="/assets/imgs/design/design_lightest_large.jpg"
-                  className="design-grid__img"
-                  alt=""
-                />
-              </picture>
+              <ResponsivePicture
+                src={DESIGN_LIGHTEST_SRC}
+                className="design-grid__picture"
+                imgClassName="design-grid__img"
+              />
             </div>
 
             <div className="design-grid__item durable" data-jsaction="zoom-in-out">
-              <picture className="design-grid__picture">
-                <source
-                  srcSet="/assets/imgs/design/design_durable_small.jpg"
-                  media="(max-width:734px)"
-                />
-                <source
-                  srcSet="/assets/imgs/design/design_durable_medium.jpg"
-                  media="(max-width:1068px)"
-                />
-                <source
-                  srcSet="/assets/imgs/design/design_durable_large.jpg"
-                  media="(max-width:1440px)"
-                />
-                <img
-                  src="/assets/imgs/design/design_durable_large.jpg"
-                  className="design-grid__img"
-                  alt=""
-                />
-              </picture>
+              <ResponsivePicture
+                src={DESIGN_DURABLE_SRC}
+                className="design-grid__picture"
+                imgClassName="design-grid__img"
+              />
             </div>
           </div>
 
